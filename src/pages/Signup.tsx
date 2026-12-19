@@ -93,7 +93,6 @@ const Signup = () => {
             required
             value={data.userName}
             onChange={handleChange}
-            placeholder="Aashish Magar"
             className="border border-gray-500 w-full m-2 rounded h-10 p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
           />
         </div>
