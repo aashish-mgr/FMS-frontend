@@ -27,16 +27,7 @@ set it in the build environment before running the build:
 VITE_API_URL=https://api.example.com/api npm run build
 ```
 
-## Deployment
+## Deployed Link
 
-Deploy `dist/` to any static host (Vercel, Netlify, Cloudflare Pages, etc.).
+https://fmsnp.vercel.app/
 
-- `vercel.json` and `public/_redirects` add the SPA fallback so deep links such
-  as `/dashboard` resolve to `index.html`.
-- Set `VITE_API_URL=https://<backend-origin>/api` in the host's build settings.
-- Set the backend `FRONTEND_URL` to this app's public origin so CORS and email
-  links match. Refresh cookies are only sent to the backend origin, so the
-  frontend must call the API with `withCredentials` (already configured).
-- If the frontend and backend are on different sites (for example
-  `*.vercel.app` and `*.onrender.com`), configure the backend with
-  `COOKIE_SAME_SITE=none` and `COOKIE_SECURE=true` over HTTPS.
